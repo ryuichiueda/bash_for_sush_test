@@ -5,7 +5,7 @@ run-comsub-eof 19
 run-set-x 112
 run-test 178
 run-casemod 33
-run-complete 118
+run-complete 121
 run-braces 0
 run-redir 161
 run-cprint 76
@@ -32,7 +32,7 @@ run-history 323
 run-dynvar 0
 run-builtins 223
 run-rsh 0
-run-intl 1073
+run-intl 1075
 run-exp-tests 768
 run-vredir 104
 run-nameref 566
