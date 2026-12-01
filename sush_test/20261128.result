@@ -48,7 +48,7 @@ run-comsub-posix 84
 run-varenv 274
 run-set-x 112
 run-read 32
-run-quotearray 245
+run-quotearray 241
 run-posixpat 0
 run-parser 0
 run-nquote5 0
@@ -73,7 +73,7 @@ run-rsh 0
 run-nquote 0
 run-errors 294
 run-comsub 70
-run-complete 118
+run-complete 121
 run-braces 0
 run-assoc 454
 run-vredir 104
