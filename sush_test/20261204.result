@@ -11,10 +11,10 @@ run-input-test 0
 run-histexpand 327
 run-herestr 0
 run-globstar 0
-run-execscript 63
+run-execscript 59
 run-procsub 0
 run-posixexp2 43
-run-func 151
+run-func 155
 run-exp-tests 774
 run-shopt 664
 run-printf 352
@@ -36,7 +36,7 @@ run-array2 0
 run-rhs-exp 28
 run-nquote3 0
 run-new-exp 383
-run-intl 179
+run-intl 170
 run-ifs-posix 0
 run-glob-test 190
 run-extglob3 0
@@ -47,7 +47,7 @@ run-cond 89
 run-comsub-posix 84
 run-varenv 273
 run-set-x 85
-run-read DNF
+run-read 32
 run-quotearray 238
 run-posixpat 0
 run-parser 0
