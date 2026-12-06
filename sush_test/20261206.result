@@ -36,7 +36,7 @@ run-array2 0
 run-rhs-exp 28
 run-nquote3 0
 run-new-exp 383
-run-intl 16
+run-intl 10
 run-ifs-posix 0
 run-glob-test 190
 run-extglob3 0
