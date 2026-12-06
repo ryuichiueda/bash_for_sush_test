@@ -5,7 +5,7 @@ run-comsub-eof 19
 run-set-x 112
 run-test 178
 run-casemod 33
-run-complete 122
+run-complete 119
 run-braces 0
 run-redir 161
 run-cprint 76
@@ -48,7 +48,7 @@ run-tilde2 0
 run-set-e 72
 run-ifs 0
 run-func 152
-run-trap 75
+run-trap 73
 run-tilde 0
 run-posix2 0
 run-parser 0
