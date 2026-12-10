@@ -1,5 +1,5 @@
 run-strip 0
-run-exportfunc 28
+run-exportfunc 27
 run-type 108
 run-trap 81
 run-set-e 72
@@ -20,10 +20,10 @@ run-shopt 664
 run-printf 351
 run-precedence 0
 run-nquote1 0
-run-nameref 578
+run-nameref 563
 run-more-exp 95
 run-invert 0
-run-ifs 8
+run-ifs 0
 run-getopts 57
 run-dynvar 0
 run-tilde2 0
@@ -45,7 +45,7 @@ run-comsub-eof 19
 run-nquote4 0
 run-cond 89
 run-comsub-posix 84
-run-varenv 270
+run-varenv 272
 run-set-x 85
 run-read 32
 run-quotearray 238
@@ -62,7 +62,7 @@ run-posixpipe 65
 run-dirstack 156
 run-dbg-support 801
 run-arith-for 82
-run-arith 30
+run-arith 16
 run-dbg-support2 0
 run-test 137
 run-quote 41
