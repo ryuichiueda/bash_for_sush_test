@@ -1,5 +1,5 @@
 run-strip 0
-run-exportfunc 21
+run-exportfunc 17
 run-type 108
 run-trap 81
 run-set-e 72
@@ -14,7 +14,7 @@ run-globstar 0
 run-execscript 63
 run-procsub 0
 run-posixexp2 43
-run-func 152
+run-func 148
 run-exp-tests 774
 run-shopt 664
 run-printf 351
@@ -64,7 +64,7 @@ run-dbg-support 801
 run-arith-for 82
 run-arith 16
 run-dbg-support2 0
-run-test 134
+run-test 137
 run-quote 41
 run-posixexp 284
 run-heredoc 135
