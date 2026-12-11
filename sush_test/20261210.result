@@ -1,5 +1,5 @@
 run-strip 0
-run-exportfunc 13
+run-exportfunc 8
 run-type 108
 run-trap 81
 run-set-e 72
@@ -11,10 +11,10 @@ run-input-test 0
 run-histexpand 327
 run-herestr 0
 run-globstar 0
-run-execscript 59
+run-execscript 67
 run-procsub 0
 run-posixexp2 43
-run-func 148
+run-func 144
 run-exp-tests 774
 run-shopt 664
 run-printf 351
