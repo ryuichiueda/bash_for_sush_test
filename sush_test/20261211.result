@@ -5,7 +5,7 @@ run-comsub-eof 19
 run-set-x 112
 run-test 178
 run-casemod 33
-run-complete 116
+run-complete 118
 run-braces 0
 run-redir 161
 run-cprint 76
@@ -48,9 +48,9 @@ run-tilde2 0
 run-set-e 72
 run-ifs 0
 run-func 145
-run-trap 73
+run-trap 75
 run-tilde 0
-run-posix2 2
+run-posix2 0
 run-parser 0
 run-extglob2 0
 run-array2 0
@@ -76,7 +76,7 @@ run-iquote 0
 run-strip 0
 run-read 32
 run-heredoc 136
-run-exportfunc 4
+run-exportfunc 0
 run-case 0
 run-alias 0
 run-more-exp 93
